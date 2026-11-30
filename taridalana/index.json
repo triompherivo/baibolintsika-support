@@ -1,6 +1,17 @@
 {
   "documents" : [
     {
+      "cycle" : 3,
+      "date" : "2026-11-29",
+      "facebookHash" : "64a9ac01d85f2ab03890ffc82dde8d7bc5690ccf40915a49468114fc3e3cc9be",
+      "facebookSchema" : 1,
+      "filename" : "alah1aminadvento_3.txt",
+      "id" : "2026-11-29-alah1aminadvento-3",
+      "sourceHash" : "036e3af1fb4cfb4c4a1d2132d361d47f1772656db7e8d0f41f339a15f0fdebea",
+      "tableNumber" : 1,
+      "title" : "Alahady voalohany amin'ny Advento"
+    },
+    {
       "cycle" : 2,
       "date" : "2026-11-15",
       "facebookHash" : "6b49bba430e6660f51a08c100a3a4d0429da53ecd6005bcf9d5325c85c0248ae",
@@ -99,5 +110,5 @@
     }
   ],
   "schema" : 1,
-  "updatedAt" : "2026-11-14T21:37:40Z"
+  "updatedAt" : "2026-11-30T17:20:41Z"
 }
