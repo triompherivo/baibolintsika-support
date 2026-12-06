@@ -2,6 +2,17 @@
   "documents" : [
     {
       "cycle" : 3,
+      "date" : "2026-12-06",
+      "facebookHash" : "0c8d3d515af6b0cfacec2fb743c64323e686ab10950fc412e314338963ab2e2f",
+      "facebookSchema" : 1,
+      "filename" : "alah2aminadvento_3.txt",
+      "id" : "2026-12-06-alah2aminadvento-3",
+      "sourceHash" : "452b1b6ca3e0ada066fdc9d2b301dd7afe17a5507e567a04d4708d8d100bd304",
+      "tableNumber" : 2,
+      "title" : "Alahady faha-2 amin'ny Advento"
+    },
+    {
+      "cycle" : 3,
       "date" : "2026-11-29",
       "facebookHash" : "64a9ac01d85f2ab03890ffc82dde8d7bc5690ccf40915a49468114fc3e3cc9be",
       "facebookSchema" : 1,
@@ -110,5 +121,5 @@
     }
   ],
   "schema" : 1,
-  "updatedAt" : "2026-11-30T17:20:41Z"
+  "updatedAt" : "2026-12-06T10:13:29Z"
 }
