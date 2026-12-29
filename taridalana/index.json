@@ -2,6 +2,17 @@
   "documents" : [
     {
       "cycle" : 3,
+      "date" : "2026-12-27",
+      "facebookHash" : "56a16ae422d5d5fb740816e825ab7386b13919f9da86f39c3fb34617d25bbc2b",
+      "facebookSchema" : 1,
+      "filename" : "alahmanarnoely_3.txt",
+      "id" : "2026-12-27-alahmanarnoely-3",
+      "sourceHash" : "2d23b8092c8c089383100b0a046a95a92ea2135ad0b385ea786bb0fb4534b916",
+      "tableNumber" : 6,
+      "title" : "Alahady Manaraka ny Noely"
+    },
+    {
+      "cycle" : 3,
       "date" : "2026-12-25",
       "facebookHash" : "d2b8c90a21faef82bd92bafd53a94d859ccc7867f08b6962e0ac3b9b9e5ca488",
       "facebookSchema" : 1,
@@ -154,5 +165,5 @@
     }
   ],
   "schema" : 1,
-  "updatedAt" : "2026-12-25T09:57:12Z"
+  "updatedAt" : "2026-12-29T07:55:40Z"
 }
