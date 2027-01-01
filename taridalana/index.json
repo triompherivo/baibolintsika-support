@@ -2,6 +2,17 @@
   "documents" : [
     {
       "cycle" : 3,
+      "date" : "2027-01-01",
+      "facebookHash" : "ab21b46cd63443f694bbbba24583dce1a18b4384e51319e11728e0cf467ed9c0",
+      "facebookSchema" : 1,
+      "filename" : "taombaovao_3.txt",
+      "id" : "2027-01-01-taombaovao-3",
+      "sourceHash" : "1db3ce798d49a5e3dc35d15058546d0db44a41e522a5e31c97c26494e80d5417",
+      "tableNumber" : 7,
+      "title" : "TAOMBAOVAO"
+    },
+    {
+      "cycle" : 3,
       "date" : "2026-12-27",
       "facebookHash" : "56a16ae422d5d5fb740816e825ab7386b13919f9da86f39c3fb34617d25bbc2b",
       "facebookSchema" : 1,
@@ -165,5 +176,5 @@
     }
   ],
   "schema" : 1,
-  "updatedAt" : "2026-12-29T07:55:40Z"
+  "updatedAt" : "2027-01-01T09:44:16Z"
 }
